@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "parakeet-audio"
+version = "0.1.0"
+description = "Zero-dependency Python audio synthesis, DSP filtering, and spectral analysis library."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+parakeet-audio = "parakeet_audio.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
